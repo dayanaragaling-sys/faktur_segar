@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="green_primary">#1E7E56</color>
+    <color name="green_dark">#14593C</color>
+    <color name="green_light">#E8F5EF</color>
+    <color name="bg_page">#F4F7F5</color>
+    <color name="text_dark">#1E2923</color>
+    <color name="text_muted">#5E6E65</color>
+    <color name="white">#FFFFFF</color>
+    <color name="danger">#C62828</color>
+</resources>
